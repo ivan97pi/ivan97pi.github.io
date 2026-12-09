@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iván Bustamante · Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</title>
+  <meta name="description" content="Portfolio de Iván Bustamante, Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM): aplicaciones de escritorio, móviles y web con Java, Android, .NET y Angular.">
+  <meta name="author" content="Iván Bustamante Azcuénaga">
+  <meta name="theme-color" content="#0b0d14">
+  <link rel="canonical" href="https://ivan97pi.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn, X...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ivan97pi.github.io/">
+  <meta property="og:title" content="Iván Bustamante · Desarrollador de aplicaciones multiplataforma">
+  <meta property="og:description" content="Técnico Superior en DAM. Aplicaciones de escritorio, móviles y web con Java, Android, .NET y Angular.">
+  <meta property="og:image" content="https://ivan97pi.github.io/assets/og.png">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="assets/fuentes/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Antes de pintar nada: tema guardado (o el del sistema), para que no haya un "parpadeo" de colores -->
+  <script>
+    (function () {
+      var tema = null;
+      try { tema = localStorage.getItem('tema'); } catch (e) {}
+      if (tema !== 'claro' && tema !== 'oscuro') {
+        tema = window.matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'oscuro';
+      }
+      document.documentElement.dataset.tema = tema;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ========== NAVEGACIÓN ========== -->
+  <header class="barra">
+    <nav class="barra-dentro" aria-label="Principal">
+      <a class="marca" href="#inicio" aria-label="Iván Bustamante, ir al inicio">
+        <span class="monograma" aria-hidden="true">IB</span>
+        <span class="marca-nombre">Iván Bustamante</span>
+      </a>
+      <ul class="enlaces">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#tecnologias">Tecnologías</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="boton-tema" type="button" aria-label="Cambiar entre modo claro y oscuro">
+        <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icono-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ========== PORTADA ========== -->
+    <section class="portada" id="inicio">
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="contenedor portada-dentro">
+        <div class="portada-texto aparece">
+          <p class="pastilla"><span class="punto" aria-hidden="true"></span>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</p>
+          <h1>Hola, soy <span class="degradado">Iván Bustamante</span></h1>
+          <p class="entradilla">
+            Desarrollo aplicaciones de <strong>escritorio</strong>, <strong>móviles</strong> y <strong>web</strong> con Java,
+            .NET y Angular. Me gusta que el software esté bien hecho de principio a fin: arquitectura clara,
+            interfaz cuidada, tests y documentación.
+          </p>
+          <div class="botones">
+            <a class="boton boton-principal" href="#proyectos">Ver proyectos</a>
+            <a class="boton boton-secundario" href="https://github.com/ivan97pi" target="_blank" rel="noopener">
+              <img src="assets/iconos/github-original.svg" alt="" width="18" height="18" class="icono-github">GitHub
+            </a>
+          </div>
+          <ul class="tira" aria-label="Tecnologías principales">
+            <li><img src="assets/iconos/java-original.svg" alt="Java" title="Java" width="30" height="30"></li>
+            <li><img src="assets/iconos/android-original.svg" alt="Android" title="Android" width="30" height="30"></li>
+            <li><img src="assets/iconos/dot-net-original.svg" alt=".NET" title=".NET" width="30" height="30"></li>
+            <li><img src="assets/iconos/visualbasic-original.svg" alt="Visual Basic .NET" title="Visual Basic .NET" width="30" height="30"></li>
+            <li><img src="assets/iconos/angular-original.svg" alt="Angular" title="Angular" width="30" height="30"></li>
+            <li><img src="assets/iconos/typescript-original.svg" alt="TypeScript" title="TypeScript" width="30" height="30"></li>
+          </ul>
+        </div>
+
+        <!-- Ventana de código decorativa -->
+        <figure class="codigo aparece" aria-label="Resumen de mi perfil, escrito como código">
+          <div class="codigo-barra" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <em>sobre-mi.ts</em>
+          </div>
+<pre><code><span class="c">// Quién soy, en pocas líneas</span>
+<span class="k">const</span> <span class="v">ivan</span> = {
+  <span class="p">titulo</span>: <span class="s">'Técnico Superior en DAM'</span>,
+  <span class="p">movil</span>: [<span class="s">'Java'</span>, <span class="s">'Android Studio'</span>],
+  <span class="p">escritorio</span>: [<span class="s">'.NET'</span>, <span class="s">'Visual Basic'</span>],
+  <span class="p">web</span>: [<span class="s">'Angular'</span>, <span class="s">'TypeScript'</span>],
+  <span class="p">aprendiendo</span>: <span class="s">'siempre'</span>,
+};</code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section class="seccion" id="sobre-mi">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparece">
+          <p class="antetitulo">Sobre mí</p>
+          <h2>Software para cualquier pantalla</h2>
+          <p class="seccion-texto">
+            Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Me formé creando aplicaciones
+            para escritorio, dispositivos móviles y web, y hoy sigo ampliando mi perfil con el desarrollo web moderno.
+          </p>
+        </header>
+
+        <div class="rejilla-3">
+          <article class="tarjeta aparece">
+            <span class="tarjeta-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg>
+            </span>
+            <h3>Multiplataforma</h3>
+            <p>Aplicaciones de escritorio con .NET y Visual Basic, móviles con Java y Android Studio, y web con Angular.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <span class="tarjeta-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            </span>
+            <h3>Código de calidad</h3>
+            <p>Código limpio y comentado, tests automáticos e integración continua para que cada cambio llegue probado.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <span class="tarjeta-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>
+            </span>
+            <h3>Aprendizaje continuo</h3>
+            <p>Me mantengo al día con las tecnologías actuales: Angular moderno con <em>signals</em>, TypeScript y Node.js.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FORMACIÓN ========== -->
+    <section class="seccion" id="formacion">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparece">
+          <p class="antetitulo">Formación</p>
+          <h2>Lo que he estudiado</h2>
+        </header>
+
+        <ol class="linea-tiempo">
+          <li class="hito aparece">
+            <span class="hito-punto" aria-hidden="true"></span>
+            <div class="tarjeta">
+              <p class="hito-etiqueta">Ciclo Formativo de Grado Superior</p>
+              <h3>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
+              <!-- Si quieres, añade aquí el centro y los años, por ejemplo:
+                   <p class="hito-fecha">2022 – 2024 · Nombre del centro</p> -->
+              <p>Titulación oficial para diseñar, programar y mantener aplicaciones de escritorio, móviles y web.</p>
+              <ul class="chips" aria-label="Módulos principales">
+                <li>Programación</li>
+                <li>Bases de datos</li>
+                <li>Entornos de desarrollo</li>
+                <li>Desarrollo de interfaces</li>
+                <li>Programación multimedia y dispositivos móviles</li>
+                <li>Acceso a datos</li>
+              </ul>
+            </div>
+          </li>
+          <li class="hito aparece">
+            <span class="hito-punto" aria-hidden="true"></span>
+            <div class="tarjeta">
+              <p class="hito-etiqueta">Formación continua</p>
+              <h3>Desarrollo web con Angular y TypeScript</h3>
+              <p>Aprendo construyendo proyectos completos, con su servidor, sus tests y su documentación.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== TECNOLOGÍAS ========== -->
+    <section class="seccion" id="tecnologias">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparece">
+          <p class="antetitulo">Tecnologías</p>
+          <h2>Con qué trabajo</h2>
+        </header>
+
+        <div class="grupo aparece">
+          <h3 class="grupo-titulo">Lenguajes</h3>
+          <ul class="tecnologias">
+            <li style="--marca:#e76f00"><img src="assets/iconos/java-original.svg" alt="" width="40" height="40"><span>Java</span></li>
+            <li style="--marca:#6c4fe0"><img src="assets/iconos/visualbasic-original.svg" alt="" width="40" height="40"><span>Visual Basic .NET</span></li>
+            <li style="--marca:#3178c6"><img src="assets/iconos/typescript-original.svg" alt="" width="40" height="40"><span>TypeScript</span></li>
+            <li style="--marca:#f0db4f"><img src="assets/iconos/javascript-original.svg" alt="" width="40" height="40"><span>JavaScript</span></li>
+            <li style="--marca:#e44d26"><img src="assets/iconos/html5-original.svg" alt="" width="40" height="40"><span>HTML5</span></li>
+            <li style="--marca:#1572b6"><img src="assets/iconos/css3-original.svg" alt="" width="40" height="40"><span>CSS3</span></li>
+          </ul>
+        </div>
+
+        <div class="grupo aparece">
+          <h3 class="grupo-titulo">Plataformas y frameworks</h3>
+          <ul class="tecnologias">
+            <li style="--marca:#3ddc84"><img src="assets/iconos/android-original.svg" alt="" width="40" height="40"><span>Android</span></li>
+            <li style="--marca:#512bd4"><img src="assets/iconos/dot-net-original.svg" alt="" width="40" height="40"><span>.NET</span></li>
+            <li style="--marca:#dd0031"><img src="assets/iconos/angular-original.svg" alt="" width="40" height="40"><span>Angular</span></li>
+            <li style="--marca:#5fa04e"><img src="assets/iconos/nodejs-original.svg" alt="" width="40" height="40"><span>Node.js</span></li>
+            <li style="--marca:#d81b60"><img src="assets/iconos/rxjs-original.svg" alt="" width="40" height="40"><span>RxJS</span></li>
+          </ul>
+        </div>
+
+        <div class="grupo aparece">
+          <h3 class="grupo-titulo">Herramientas</h3>
+          <ul class="tecnologias">
+            <li style="--marca:#3ddc84"><img src="assets/iconos/androidstudio-original.svg" alt="" width="40" height="40"><span>Android Studio</span></li>
+            <li style="--marca:#865fc5"><img src="assets/iconos/visualstudio-original.svg" alt="" width="40" height="40"><span>Visual Studio</span></li>
+            <li style="--marca:#23a9f2"><img src="assets/iconos/vscode-original.svg" alt="" width="40" height="40"><span>VS Code</span></li>
+            <li style="--marca:#f05032"><img src="assets/iconos/git-original.svg" alt="" width="40" height="40"><span>Git</span></li>
+            <li style="--marca:#8b949e"><img src="assets/iconos/github-original.svg" alt="" width="40" height="40" class="icono-github"><span>GitHub</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROYECTOS ========== -->
+    <section class="seccion" id="proyectos">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparece">
+          <p class="antetitulo">Proyectos</p>
+          <h2>Lo que he construido</h2>
+        </header>
+
+        <article class="proyecto tarjeta aparece">
+          <div class="proyecto-cabecera">
+            <span class="proyecto-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+            </span>
+            <div>
+              <h3>GameZone</h3>
+              <p class="proyecto-tipo">Aplicación web · Proyecto personal</p>
+            </div>
+          </div>
+          <p>
+            Web para descubrir lanzamientos de videojuegos y organizar una colección personal, con datos reales de la
+            API de RAWG y un servidor propio que protege la clave.
+          </p>
+          <ul class="proyecto-puntos">
+            <li>Filtros por género, plataforma y año, y Metascore por plataforma</li>
+            <li>Colección personal con trofeos, miniaturas y opiniones</li>
+            <li>230 tests y comprobación automática con GitHub Actions</li>
+          </ul>
+          <div class="proyecto-pie">
+            <ul class="chips" aria-label="Tecnologías del proyecto">
+              <li>Angular 22</li><li>TypeScript</li><li>RxJS</li><li>Node.js</li><li>Vitest</li>
+            </ul>
+            <a class="boton boton-secundario boton-pequeno" href="https://github.com/ivan97pi/WebGameZone" target="_blank" rel="noopener">Ver código →</a>
+          </div>
+        </article>
+
+        <p class="mas-proyectos aparece">
+          <a href="https://github.com/ivan97pi?tab=repositories" target="_blank" rel="noopener">Ver todos mis repositorios en GitHub →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section class="seccion" id="contacto">
+      <div class="contenedor">
+        <div class="contacto tarjeta aparece">
+          <h2>¿Hablamos?</h2>
+          <p>Si quieres saber más de mí o de mis proyectos, puedes encontrarme aquí:</p>
+          <div class="botones">
+            <a class="boton boton-principal" href="https://github.com/ivan97pi" target="_blank" rel="noopener">
+              <img src="assets/iconos/github-original.svg" alt="" width="18" height="18" class="icono-github icono-blanco">github.com/ivan97pi
+            </a>
+            <!-- Cuando quieras, quita las marcas de comentario de estas líneas y pon tus datos:
+            <a class="boton boton-secundario" href="mailto:tu-correo@ejemplo.com">Correo</a>
+            <a class="boton boton-secundario" href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">LinkedIn</a>
+            -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-dentro">
+      <p>© <span id="anio">2026</span> Iván Bustamante Azcuénaga</p>
+      <p class="creditos">
+        Iconos de <a href="https://devicon.dev" target="_blank" rel="noopener">Devicon</a> (MIT) ·
+        Tipografía <a href="https://rsms.me/inter/" target="_blank" rel="noopener">Inter</a> (OFL)
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
