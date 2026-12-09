@@ -333,7 +333,13 @@ ol {
   backdrop-filter: blur(8px);
 }
 
+/* Versión corta del título: solo se ve en el móvil */
+.texto-corto {
+  display: none;
+}
+
 .punto {
+  flex-shrink: 0; /* que no se aplaste aunque el texto ocupe varias líneas */
   width: 8px;
   height: 8px;
   background: #22c55e;
@@ -910,5 +916,13 @@ h2 {
 
   .marca-nombre {
     display: none;
+  }
+
+  .pastilla .texto-largo {
+    display: none;
+  }
+
+  .pastilla .texto-corto {
+    display: inline;
   }
 }
