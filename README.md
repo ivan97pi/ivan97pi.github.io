@@ -1,14 +1,18 @@
-# ivan97pi.github.io
+<a href="https://ivan97pi.github.io">
+  <img src="assets/og.png" alt="Portfolio de Iván Bustamante. Pulsa para abrir ivan97pi.github.io" width="100%">
+</a>
 
-Portfolio personal de **Iván Bustamante**, Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM).
+<p align="center">
+  <a href="https://ivan97pi.github.io"><img src="assets/boton-abrir.svg" alt="Abrir portfolio: ivan97pi.github.io" height="48"></a>
+</p>
 
-👉 **https://ivan97pi.github.io**
+<p align="center"><b><a href="https://ivan97pi.github.io">ivan97pi.github.io</a></b></p>
 
-Hecho con HTML, CSS y JavaScript, sin librerías ni compilación: modo claro y oscuro, adaptado al móvil y
-publicado gratis con GitHub Pages.
+---
 
-## Créditos
-
-- Iconos de tecnologías: [Devicon](https://devicon.dev) (licencia MIT, en `assets/iconos/LICENSE-devicon.txt`).
-- Tipografía: [Inter](https://rsms.me/inter/) (licencia SIL Open Font License, en `assets/fuentes/LICENSE-inter.txt`).
-- Los logotipos son marcas de sus respectivos propietarios.
+<sub>
+Portfolio hecho con HTML, CSS y JavaScript, sin librerías, y publicado con GitHub Pages.
+Iconos de tecnologías: <a href="https://devicon.dev">Devicon</a> (MIT, <code>assets/iconos/LICENSE-devicon.txt</code>) ·
+Tipografía: <a href="https://rsms.me/inter/">Inter</a> (SIL OFL, <code>assets/fuentes/LICENSE-inter.txt</code>) ·
+Los logotipos son marcas de sus respectivos propietarios.
+</sub>
